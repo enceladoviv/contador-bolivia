@@ -1,0 +1,46 @@
+{
+  "facturas": [
+    {
+      "numero": "FAC-2024-001",
+      "descripcion": "Supermercado Central",
+      "monto": 1500.50,
+      "moneda": "Bs.",
+      "fecha": "01/11/2024"
+    },
+    {
+      "numero": "FAC-2024-002",
+      "descripcion": "Internet Rápido Bolivia",
+      "monto": 250.00,
+      "moneda": "Bs.",
+      "fecha": "05/11/2024"
+    },
+    {
+      "numero": "FAC-2024-003",
+      "descripcion": "Aduana La Paz",
+      "monto": 5000.75,
+      "moneda": "USD",
+      "fecha": "08/11/2024"
+    },
+    {
+      "numero": "FAC-2024-004",
+      "descripcion": "Petrobras Bolivia",
+      "monto": 850.00,
+      "moneda": "Bs.",
+      "fecha": "10/11/2024"
+    },
+    {
+      "numero": "FAC-2024-005",
+      "descripcion": "Auditoría Contable SAC",
+      "monto": 3200.00,
+      "moneda": "Bs.",
+      "fecha": "12/11/2024"
+    },
+    {
+      "numero": "FAC-2024-006",
+      "descripcion": "Tech Solutions",
+      "monto": 4500.00,
+      "moneda": "Bs.",
+      "fecha": "15/11/2024"
+    }
+  ]
+}
